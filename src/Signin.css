@@ -1,0 +1,161 @@
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color:rgb(0, 0, 0);
+    color: #111;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #000000;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+  }
+
+.register-wrapper {
+    height: 100vh;
+    background:linear-gradient(to bottom,black,rgb(78, 7, 98));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .register-card {
+    background:linear-gradient(to left,black,rgb(38, 29, 41));
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    text-align: center;
+  }
+
+  .register-card h2 {
+    color:white;
+  }
+  
+  .register-card p {
+    color: rgb(78,7,98);
+    margin-bottom: 20px;
+  }
+  
+  .register-card input,
+  .register-card textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+  
+  .register-card button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #3b154c;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+  
+  /* Divider */
+  .divider {
+    margin: 20px 0;
+    color: #aaa;
+  }
+  
+  /* Google Button */
+  .google-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: white;
+    color: #444;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .google-btn img {
+    height: 20px;
+  }
+
+  .signin-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #1a1a40, #6c63ff);
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+  
+  .signin-box {
+    background: #2d2d60;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+  }
+  
+  .logo-circle {
+    background: white;
+    color: #6c63ff;
+    font-weight: bold;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+  }
+  
+  .signin-box input {
+    display: block;
+    margin: 1rem auto;
+    padding: 0.5rem;
+    width: 80%;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  .signin-btn {
+    background: #6c63ff;
+    color: white;
+    border: none;
+    padding: 0.7rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 1rem;
+    width: 80%;
+  }
+  
+  .footer-links {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .footer-links span,
+  .forgot-link {
+    color: #bbb;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  
+  
+  

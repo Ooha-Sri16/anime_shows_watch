@@ -1,0 +1,22 @@
+.club-list-container {
+    padding: 20px;
+    color: white;
+    background-color: #0d0d0d;
+    min-height: 100vh;
+  }
+  
+  .club-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .club-card {
+    background-color: #2e003e;
+    color: #fff;
+    border: 1px solid #7700aa;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #7700aa55;
+  }
+  
